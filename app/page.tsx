@@ -31,7 +31,7 @@ export default function HomePage() {
             </a>
           </nav>
           <Button className="bg-emerald-600 hover:bg-emerald-700"><a href=
-          "https://api.whatsapp.com/send/?phone=917305895892&text&type=phone_number&app_absent=0" target='_blank'>Chat with us</a></Button>
+          "https://api.whatsapp.com/send/?phone=917305895892&text=Hi&type=phone_number&app_absent=0" target='_blank'>Chat with us</a></Button>
         </div>
       </header>
 
@@ -172,7 +172,7 @@ export default function HomePage() {
                       </li>
                     ))}
                   </ul>
-                  <Button className="w-full mt-4 bg-emerald-600 hover:bg-emerald-700">Get Quote</Button>
+              
                 </CardContent>
               </Card>
             ))}
