@@ -3,6 +3,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Wheat as Grain, Leaf, Award, Users, Phone, Mail, MapPin, Clock } from "lucide-react"
 
+
+
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-emerald-50 to-orange-50">
@@ -10,8 +12,8 @@ export default function HomePage() {
       <header className="bg-white shadow-sm border-b border-emerald-200">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-2">
-            <Grain className="h-8 w-8 text-emerald-600" />
-            <span className="text-2xl font-bold text-emerald-800">Iyarkaiarisi</span>
+            <img src="IYarkaiarisilogo.png"  width='100' height='100'/>
+            <span className="text-2xl font-bold text-emerald-800">IYARKAI ARISI</span>
           </div>
           <nav className="hidden md:flex space-x-6">
             <a href="#home" className="text-emerald-700 hover:text-emerald-900 font-medium">
