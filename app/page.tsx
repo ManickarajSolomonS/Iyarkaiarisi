@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { GrapeIcon as Grain, Leaf, Award, Users, Phone, Mail, MapPin, Clock } from "lucide-react"
+import { Wheat as Grain, Leaf, Award, Users, Phone, Mail, MapPin, Clock } from "lucide-react"
 
 export default function HomePage() {
   return (
@@ -117,14 +117,14 @@ export default function HomePage() {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-amber-900 mb-4">Our Rice Varieties</h2>
             <p className="text-lg text-amber-700 max-w-2xl mx-auto">
-              From aromatic basmati to nutritious brown rice, we offer a wide range of premium varieties.
+              From aromatic Unpolished to nutritious brown rice, we offer a wide range of premium varieties.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                name: "Traditional Basmati",
+                name: "Unpolished Ponni Rice",
                 description: "Long-grain aromatic rice with distinctive fragrance and flavor",
                 features: ["Aged for 2+ years", "Extra long grain", "Premium quality"],
               },
@@ -244,11 +244,11 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center">
                   <Mail className="h-5 w-5 text-amber-600 mr-3" />
-                  <span className="text-amber-700">info@iyarkaiarisi.in</span>
+                  <span className="text-amber-700">iyarkaiarisi@gmail.com</span>
                 </div>
                 <div className="flex items-center">
                   <MapPin className="h-5 w-5 text-amber-600 mr-3" />
-                  <span className="text-amber-700">Rice Mill Complex, Tamil Nadu, India</span>
+                  <span className="text-amber-700">Tirunelveli, Tamil Nadu, India</span>
                 </div>
                 <div className="flex items-center">
                   <Clock className="h-5 w-5 text-amber-600 mr-3" />
