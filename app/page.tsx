@@ -271,6 +271,7 @@ export default function HomePage() {
                       type="text"
                       className="w-full px-3 py-2 border border-green-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
                       placeholder="Your full name"
+                      name="name"
                     />
                   </div>
                   <div>
@@ -279,6 +280,7 @@ export default function HomePage() {
                       type="email"
                       className="w-full px-3 py-2 border border-green-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
                       placeholder="your@email.com"
+                      name="email"
                     />
                   </div>
                   <div>
@@ -287,6 +289,7 @@ export default function HomePage() {
                       rows={4}
                       className="w-full px-3 py-2 border border-green-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
                       placeholder="Tell us about your requirements..."
+                      name="message"
                     ></textarea>
                   </div>
                   <Button className="w-full bg-green-600 hover:bg-green-700">Send Message</Button>
