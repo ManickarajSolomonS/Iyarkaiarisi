@@ -227,7 +227,7 @@ export default function HomePage() {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-amber-900 mb-4">Get In Touch</h2>
             <p className="text-lg text-amber-700 max-w-2xl mx-auto">
-              Ready to experience the finest traditional rice? Contact us for bulk orders and wholesale inquiries.
+              Ready to experience the finest traditional rice? Contact us for bulk orders, Retail orders, wholesale inquiries.
             </p>
           </div>
 
@@ -300,9 +300,12 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="bg-amber-900 text-amber-100 py-8 px-4">
         <div className="container mx-auto text-center">
+              <div className="flex items-center justify-center space-x-2 mb-4">
+              <img src="newlogo.png"  width='150' height='100'/>
+              </div>
           <div className="flex items-center justify-center space-x-2 mb-4">
-            <Grain className="h-6 w-6" />
-            <span className="text-xl font-bold">Iyarkaiarisi</span>
+             
+            <span className="text-xl font-bold">IYARKAI ARISI</span>
           </div>
           <p className="mb-4">Traditional Rice Manufacturing - Preserving Heritage, Delivering Quality</p>
           <p className="text-sm text-amber-300">
