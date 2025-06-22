@@ -12,8 +12,8 @@ export default function HomePage() {
       <header className="bg-white shadow-sm border-b border-green-200">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-2">
-            <img src="IYarkaiarisilogo.png"  width='100' height='100'/>
-            <span className="text-2xl font-bold text-green-800">IYARKAI ARISI</span>
+            <img src="newlogo.png"  width='100' height='100'/>
+            <span className="text-2xl font-bold text-amber-800">IYARKAI ARISI</span>
           </div>
           <nav className="hidden md:flex space-x-6">
             <a href="#home" className="text-green-700 hover:text-green-900 font-medium">
