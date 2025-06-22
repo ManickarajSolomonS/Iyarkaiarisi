@@ -128,23 +128,13 @@ export default function HomePage() {
             {[
               {
                 name: "Unpolished Ponni Rice",
-                description: "Long-grain aromatic rice with distinctive fragrance and flavor",
+                description: "Experience the True Taste of Tradition - Naturally Crafted, Nutritionally Rich Rice",
                 features: ["Aged for 2+ years", "Extra long grain", "Premium quality"],
               },
               {
                 name: "Brown Rice",
                 description: "Nutritious whole grain rice with natural bran layer intact",
                 features: ["High fiber", "Rich in nutrients", "Naturally processed"],
-              },
-              {
-                name: "Jasmine Rice",
-                description: "Fragrant long-grain rice with soft, sticky texture",
-                features: ["Aromatic", "Perfect texture", "Traditional variety"],
-              },
-              {
-                name: "Sona Masoori",
-                description: "Medium-grain rice known for its lightweight and aromatic nature",
-                features: ["Low starch", "Easy to digest", "Popular choice"],
               },
               {
                 name: "Red Rice",
