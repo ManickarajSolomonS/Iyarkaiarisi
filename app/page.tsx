@@ -151,10 +151,10 @@ export default function HomePage() {
                 <CardHeader>
                   <div className="w-full h-48 bg-gradient-to-br from-green-100 to-green-200 rounded-lg mb-4 flex items-center justify-center">
                    {/*  <Grain className="h-16 w-16 text-green-600" /> */}
-{(index==1)&& <img src="unpolishedrice.png"  width='100' height='100'/>}
+{(index==0)&& <img src="unpolishedrice.png"  width='100' height='100'/>}
+{(index==1)&& <img src="brownrice.png" />}
 {(index==2)&& <img src="brownrice.png" />}
-{(index==3)&& <img src="brownrice.png" />}
-{(index==4)&& <img src="ponnirice.png"  width='100' height='100'/>}
+{(index==3)&& <img src="ponnirice.png"  width='100' height='100'/>}
                   </div>
                   <CardTitle className="text-green-900">{product.name}</CardTitle>
                   <CardDescription className="text-green-700">{product.description}</CardDescription>
