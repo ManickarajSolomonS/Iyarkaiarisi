@@ -5,32 +5,38 @@ import { Wheat as Grain, Leaf, Award, Users, Phone, Mail, MapPin, Clock, Chevron
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 via-amber-50 to-slate-50">
+    <div className="min-h-screen bg-gradient-to-b from-slate-50 via-emerald-50 to-slate-50">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 shadow-md border-b border-amber-100">
+      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 shadow-md border-b border-emerald-100">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-3">
             <img src="newlogo.png" width="80" height="80" alt="Iyarkai Arisi Logo" className="rounded-lg shadow-sm" />
             <div>
-              <span className="text-xl font-bold bg-gradient-to-r from-amber-700 to-orange-600 bg-clip-text text-transparent">IYARKAI ARISI</span>
-              <p className="text-xs text-amber-600 font-medium">Traditional Rice Manufacturing</p>
+              <span className="text-xl font-bold bg-gradient-to-r from-emerald-700 to-teal-600 bg-clip-text text-transparent">IYARKAI ARISI</span>
+              <p className="text-xs text-emerald-600 font-medium">பாரம்பரிய அரிசி உற்பத்தி</p>
             </div>
           </div>
           <nav className="hidden md:flex space-x-1">
-            {["Home", "About", "Products", "Process", "Contact"].map((item) => (
+            {[
+              { en: "Home", ta: "முகப்பு" },
+              { en: "About", ta: "பற்றி" },
+              { en: "Products", ta: "பொருட்கள்" },
+              { en: "Process", ta: "செயல்முறை" },
+              { en: "Contact", ta: "தொடர்பு" }
+            ].map((item) => (
               <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
-                className="px-4 py-2 rounded-lg text-amber-700 hover:bg-amber-100 hover:text-amber-900 font-medium transition-all duration-200"
+                key={item.en}
+                href={`#${item.en.toLowerCase()}`}
+                className="px-4 py-2 rounded-lg text-emerald-700 hover:bg-emerald-100 hover:text-emerald-900 font-medium transition-all duration-200"
               >
-                {item}
+                {item.ta}
               </a>
             ))}
           </nav>
           <a href="https://api.whatsapp.com/send/?phone=917598146980&text=Hi&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">
-            <Button className="bg-gradient-to-r from-amber-600 to-orange-500 hover:from-amber-700 hover:to-orange-600 text-white shadow-lg hover:shadow-xl transition-all duration-200 gap-2">
+            <Button className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white shadow-lg hover:shadow-xl transition-all duration-200 gap-2">
               <Sparkles className="h-4 w-4" />
-              Chat Now
+              இப்போது விசாரிக்கவும்
             </Button>
           </a>
         </div>
@@ -39,29 +45,29 @@ export default function HomePage() {
       {/* Hero Section */}
       <section id="home" className="relative py-24 px-4 overflow-hidden">
         <div className="absolute inset-0 opacity-30">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-amber-200 to-transparent rounded-full blur-3xl"></div>
-          <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-orange-200 to-transparent rounded-full blur-3xl"></div>
+          <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-emerald-200 to-transparent rounded-full blur-3xl"></div>
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-teal-200 to-transparent rounded-full blur-3xl"></div>
         </div>
         <div className="container mx-auto text-center relative z-10">
-          <Badge className="mb-4 bg-gradient-to-r from-amber-100 to-orange-100 text-amber-800 border-amber-300 px-4 py-1.5 text-sm font-semibold">
+          <Badge className="mb-4 bg-gradient-to-r from-emerald-100 to-teal-100 text-emerald-800 border-emerald-300 px-4 py-1.5 text-sm font-semibold">
             <Star className="h-4 w-4 mr-2 fill-current" />
-            Trusted Since Generations
+            தலைமுறைகளாக நம்பிக்கை
           </Badge>
           <h1 className="text-6xl md:text-7xl font-bold mb-6 leading-tight">
-            <span className="bg-gradient-to-r from-amber-900 via-orange-700 to-amber-900 bg-clip-text text-transparent">Pure Rice,</span>
+            <span className="bg-gradient-to-r from-emerald-900 via-teal-700 to-emerald-900 bg-clip-text text-transparent">தூய அரிசி,</span>
             <br />
-            <span className="bg-gradient-to-r from-orange-500 to-amber-600 bg-clip-text text-transparent">Timeless Taste</span>
+            <span className="bg-gradient-to-r from-teal-500 to-emerald-600 bg-clip-text text-transparent">கால அளவிலான சுவை</span>
           </h1>
-          <p className="text-xl md:text-2xl text-amber-800 mb-10 max-w-3xl mx-auto leading-relaxed font-light">
-            Experience centuries of heritage in every grain. We preserve age-old methods to bring you the finest quality rice with unmatched taste and nutrition.
+          <p className="text-xl md:text-2xl text-emerald-800 mb-10 max-w-3xl mx-auto leading-relaxed font-light">
+            ஒவ்வொரு தானியத்தில் நூற்றாண்டுகளின் மரபு அனுபவ செய்யுங்கள். நாங்கள் பழைய முறைகளைப் பாதுகாத்து, சிறந்த தரமான அரிசியை உங்களுக்குக் கொண்டு வருகிறோம்.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-gradient-to-r from-amber-600 to-orange-500 hover:from-amber-700 hover:to-orange-600 text-white px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200 gap-2">
+            <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white px-8 py-6 text-lg shadow-lg hover:shadow-xl transition-all duration-200 gap-2">
               <Grain className="h-5 w-5" />
-              View Products
+              பொருட்களைக் காண்க
             </Button>
-            <Button size="lg" variant="outline" className="border-2 border-amber-400 text-amber-700 hover:bg-amber-50 px-8 py-6 text-lg font-semibold transition-all duration-200 gap-2">
-              Learn Our Process
+            <Button size="lg" variant="outline" className="border-2 border-emerald-400 text-emerald-700 hover:bg-emerald-50 px-8 py-6 text-lg font-semibold transition-all duration-200 gap-2">
+              எங்கள் செயல்முறையை அறியுங்கள்
               <ChevronRight className="h-5 w-5" />
             </Button>
           </div>
@@ -72,29 +78,29 @@ export default function HomePage() {
       <section id="about" className="py-20 px-4 bg-white/50 backdrop-blur">
         <div className="container mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-amber-900 to-orange-700 bg-clip-text text-transparent">Our Heritage</h2>
-            <p className="text-lg text-amber-700 max-w-2xl mx-auto leading-relaxed">
-              Rooted in tradition, committed to excellence. Our family has been perfecting the art of rice processing for generations, maintaining the highest standards.
+            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-emerald-900 to-teal-700 bg-clip-text text-transparent">எங்கள் மரபு</h2>
+            <p className="text-lg text-emerald-700 max-w-2xl mx-auto leading-relaxed">
+              பாரம்பரியத்தில் வேரூன்றிய, சிறப்புக்கு நிবேதிக்கப்பட்ட. எங்கள் குடும்பம் தலைமுறைகளாக அரிசி செயல்முறையின் கலையை நன்றாக கற்றுக்கொண்டுள்ளது.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { icon: Award, title: "Premium Quality", description: "Every grain is carefully selected and processed to maintain the highest standards of quality and purity." },
-              { icon: Leaf, title: "Natural Process", description: "We use traditional, chemical-free methods that preserve natural nutrients and authentic taste." },
-              { icon: Users, title: "Trusted by Families", description: "Thousands of families trust us for their daily rice needs, making us a household name." },
+              { icon: Award, title: "உயர்ந்த தரம்", description: "ஒவ்வொரு தானியமும் கவனமாக தேர்ந்தெடுக்கப்பட்டு, சிறந்த தர மற்றும் தூய்மையைப் பராமரிக்கவும் செயல்பட்டுள்ளது." },
+              { icon: Leaf, title: "இயற்கையான செயல்முறை", description: "நாங்கள் பாரம்பரிய, இரசாயன-இல்லாத முறைகளைப் பயன்படுத்துகிறோம் இயற்கையான ஊட்டச்சத்து மற்றும் உண்மையான சுவையைப் பாதுகாக்க." },
+              { icon: Users, title: "குடும்பங்களால் நம்பிக்கை", description: "ஆயிரக்கணக்கான குடும்பங்கள் தங்களின் தினசரி அரிசி தேவைக்கு எங்களை நம்புகின்றன, எங்களை ஒரு குடும்ப பெயரை செய்துள்ளது." },
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
-                <Card key={idx} className="border-amber-200/50 hover:shadow-xl hover:border-amber-300 transition-all duration-300 bg-gradient-to-br from-amber-50 to-white">
+                <Card key={idx} className="border-emerald-200/50 hover:shadow-xl hover:border-emerald-300 transition-all duration-300 bg-gradient-to-br from-emerald-50 to-white">
                   <CardHeader className="text-center">
-                    <div className="w-16 h-16 bg-gradient-to-br from-amber-100 to-orange-100 rounded-lg flex items-center justify-center mx-auto mb-4">
-                      <Icon className="h-8 w-8 text-amber-600" />
+                    <div className="w-16 h-16 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-lg flex items-center justify-center mx-auto mb-4">
+                      <Icon className="h-8 w-8 text-emerald-600" />
                     </div>
-                    <CardTitle className="text-amber-900 text-xl">{item.title}</CardTitle>
+                    <CardTitle className="text-emerald-900 text-xl">{item.title}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-amber-700 text-center leading-relaxed">{item.description}</p>
+                    <p className="text-emerald-700 text-center leading-relaxed">{item.description}</p>
                   </CardContent>
                 </Card>
               );
@@ -104,36 +110,36 @@ export default function HomePage() {
       </section>
 
       {/* Products Section */}
-      <section id="products" className="py-20 px-4 bg-gradient-to-br from-amber-50 via-transparent to-orange-50">
+      <section id="products" className="py-20 px-4 bg-gradient-to-br from-emerald-50 via-transparent to-teal-50">
         <div className="container mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-amber-900 to-orange-700 bg-clip-text text-transparent">Our Rice Varieties</h2>
-            <p className="text-lg text-amber-700 max-w-2xl mx-auto leading-relaxed">
-              From aromatic varieties to nutritious options, we offer premium rice perfect for every meal and preference.
+            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-emerald-900 to-teal-700 bg-clip-text text-transparent">எங்கள் அரிசி வகைகள்</h2>
+            <p className="text-lg text-emerald-700 max-w-2xl mx-auto leading-relaxed">
+              வாசனையுடைய வகைகளிலிருந்து ஊட்டச்சத்துமிக்க விருப்பங்கள் வரை, ஒவ்வொரு உணவு மற்றும் விருப்பத்திற்குப் பொருத்தமான உயர்ந்த தரமான அரிசி வகைகளை வழங்குகிறோம்.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { name: "Unpolished Ponni Rice", description: "Naturally Crafted, Nutritionally Rich", features: ["Aged 2+ years", "Premium quality", "Traditional"], img: "unpolishedrice.png" },
-              { name: "Brown Rice", description: "Whole grain with natural bran layer", features: ["High fiber", "Rich nutrients", "Naturally processed"], img: "brownrice.png" },
-              { name: "Red Rice", description: "Nutrient-rich with red bran layer", features: ["High antioxidants", "Unique flavor", "Health benefits"], img: "brownrice.png" },
-              { name: "Ponni Rice", description: "Popular South Indian short-grain variety", features: ["Traditional variety", "Perfect daily meals", "Great taste"], img: "ponnirice.png" },
+              { name: "மெருகு இல்லாத பொன்னி அரிசி", description: "இயற்கையாக உருவாக்கப்பட்ட, ஊட்டச்சத்தில் நிறைந்த", features: ["2+ ஆண்டு வயது", "உயர்ந்த தரம்", "பாரம்பரிய"], img: "unpolishedrice.png" },
+              { name: "பழுப்பு அரிசி", description: "இயற்கையான தவிடு அடுக்குடன் முழு தானியம்", features: ["அதிக நார்", "வளமான ஊட்டச்சத்து", "இயற்கையாக செயல்பட்ட"], img: "brownrice.png" },
+              { name: "சிவப்பு அரிசி", description: "சிவப்பு தவிடு அடுக்குடன் ஊட்டச்சத்திலிருந்து", features: ["உயர் ஆக்ஸிஜனேற்றிகள்", "தனித்துவமான சுவை", "ஆரோக்கிய நன்மைகள்"], img: "brownrice.png" },
+              { name: "பொன்னி அரிசி", description: "பிரபல தென்னிந்திய குறுகிய-தானியம் வகை", features: ["பாரம்பரிய வகை", "சிறந்த தினசரி உணவு", "சிறந்த சுவை"], img: "ponnirice.png" },
             ].map((product, index) => (
               <div key={index} className="group">
-                <Card className="border-amber-200/50 hover:shadow-2xl hover:border-amber-400 transition-all duration-300 bg-white h-full overflow-hidden">
+                <Card className="border-emerald-200/50 hover:shadow-2xl hover:border-emerald-400 transition-all duration-300 bg-white h-full overflow-hidden">
                   <CardHeader className="p-4">
-                    <div className="relative w-full h-40 bg-gradient-to-br from-amber-100 to-orange-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                    <div className="relative w-full h-40 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
                       <img src={product.img} alt={product.name} className="h-full object-cover group-hover:scale-110 transition-transform duration-300" />
                     </div>
-                    <CardTitle className="text-amber-900 text-lg">{product.name}</CardTitle>
-                    <CardDescription className="text-amber-700 text-sm">{product.description}</CardDescription>
+                    <CardTitle className="text-emerald-900 text-lg">{product.name}</CardTitle>
+                    <CardDescription className="text-emerald-700 text-sm">{product.description}</CardDescription>
                   </CardHeader>
                   <CardContent className="p-4 pt-0">
                     <ul className="space-y-2">
                       {product.features.map((feature, idx) => (
-                        <li key={idx} className="flex items-center text-sm text-amber-700">
-                          <Star className="h-3 w-3 fill-amber-600 text-amber-600 mr-2" />
+                        <li key={idx} className="flex items-center text-sm text-emerald-700">
+                          <Star className="h-3 w-3 fill-emerald-600 text-emerald-600 mr-2" />
                           {feature}
                         </li>
                       ))}
@@ -147,32 +153,32 @@ export default function HomePage() {
       </section>
 
       {/* Process Section */}
-      <section id="process" className="py-20 px-4 bg-gradient-to-r from-white via-amber-50/50 to-white">
+      <section id="process" className="py-20 px-4 bg-gradient-to-r from-white via-emerald-50/50 to-white">
         <div className="container mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-amber-900 to-orange-700 bg-clip-text text-transparent">Traditional Process</h2>
-            <p className="text-lg text-amber-700 max-w-2xl mx-auto leading-relaxed">
-              Every step is carefully executed to preserve natural goodness and authentic taste
+            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-emerald-900 to-teal-700 bg-clip-text text-transparent">பாரம்பரிய செயல்முறை</h2>
+            <p className="text-lg text-emerald-700 max-w-2xl mx-auto leading-relaxed">
+              ஒவ்வொரு படியும் இயற்கையான நன்மை மற்றும் உண்மையான சுவையைப் பாதுகாக்க கவனமாக செயல்பட்டுள்ளது
             </p>
           </div>
 
           <div className="relative">
-            <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-amber-200 via-orange-300 to-amber-200 -translate-y-1/2"></div>
+            <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-emerald-200 via-teal-300 to-emerald-200 -translate-y-1/2"></div>
             <div className="grid lg:grid-cols-4 gap-8 relative">
               {[
-                { step: "1", title: "Selection", description: "Carefully selecting the finest paddy from trusted farmers" },
-                { step: "2", title: "Cleaning", description: "Traditional cleaning methods to remove impurities naturally" },
-                { step: "3", title: "Processing", description: "Time-tested techniques passed down through generations" },
-                { step: "4", title: "Packaging", description: "Hygienic packaging to preserve freshness and quality" },
+                { step: "1", title: "தேர்வு", description: "நம்பகமான விவசாயிகளிடமிருந்து சிறந்த நெல்களை கவனமாக தேர்ந்தெடுக்கல்" },
+                { step: "2", title: "சுத்திகரிப்பு", description: "பாரம்பரிய சுத்திகரிப்பு முறைகளால் அசுத்தங்களை இயற்கையாக அகற்றுதல்" },
+                { step: "3", title: "செயலாக்கம்", description: "தலைமுறைகளாக கடந்துவந்த பரீட்சிக்கப்பட்ட நுட்பங்கள்" },
+                { step: "4", title: "பொதிதல்", description: "புதেயமை மற்றும் தரம் பாதுகாக்க சுத்தமான பொதிதல்" },
               ].map((process, index) => (
                 <div key={index} className="text-center">
                   <div className="relative mb-6">
-                    <div className="w-20 h-20 bg-gradient-to-br from-amber-600 to-orange-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 relative z-10">
+                    <div className="w-20 h-20 bg-gradient-to-br from-emerald-600 to-teal-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 relative z-10">
                       {process.step}
                     </div>
                   </div>
-                  <h3 className="text-2xl font-bold text-amber-900 mb-2">{process.title}</h3>
-                  <p className="text-amber-700 leading-relaxed">{process.description}</p>
+                  <h3 className="text-2xl font-bold text-emerald-900 mb-2">{process.title}</h3>
+                  <p className="text-emerald-700 leading-relaxed">{process.description}</p>
                 </div>
               ))}
             </div>
@@ -181,18 +187,18 @@ export default function HomePage() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 px-4 bg-gradient-to-br from-amber-50 to-orange-50">
+      <section id="contact" className="py-20 px-4 bg-gradient-to-br from-emerald-50 to-teal-50">
         <div className="container mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-amber-900 to-orange-700 bg-clip-text text-transparent">Get In Touch</h2>
-            <p className="text-lg text-amber-700 max-w-2xl mx-auto leading-relaxed">
-              Ready to experience the finest traditional rice? We&apos;re here to help with any inquiries.
+            <h2 className="text-5xl font-bold mb-4 bg-gradient-to-r from-emerald-900 to-teal-700 bg-clip-text text-transparent">தொடர்பு கொள்ளுங்கள்</h2>
+            <p className="text-lg text-emerald-700 max-w-2xl mx-auto leading-relaxed">
+              சிறந்த பாரம்பரிய அரிசி அனுபவம் செய்ய தயாரா? எந்த விசாரணைக்கும் நாங்கள் இங்கே உள்ளோம்.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
             <div>
-              <h3 className="text-3xl font-bold text-amber-900 mb-8">Contact Information</h3>
+              <h3 className="text-3xl font-bold text-emerald-900 mb-8">தொடர்பு தகவல்</h3>
               <div className="space-y-6">
                 {[
                   { icon: Phone, label: "+91 7598146980" },
@@ -203,55 +209,55 @@ export default function HomePage() {
                   const Icon = item.icon;
                   return (
                     <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white/50 hover:bg-white transition-colors duration-200">
-                      <div className="w-12 h-12 bg-gradient-to-br from-amber-100 to-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                        <Icon className="h-6 w-6 text-amber-600" />
+                      <div className="w-12 h-12 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <Icon className="h-6 w-6 text-emerald-600" />
                       </div>
-                      <span className="text-amber-800 font-medium pt-1">{item.label}</span>
+                      <span className="text-emerald-800 font-medium pt-1">{item.label}</span>
                     </div>
                   );
                 })}
               </div>
             </div>
 
-            <Card className="border-amber-200/50 shadow-xl bg-white">
+            <Card className="border-emerald-200/50 shadow-xl bg-white">
               <CardHeader>
-                <CardTitle className="text-amber-900 text-2xl">Send us a Message</CardTitle>
-                <CardDescription className="text-amber-700">We&apos;ll respond within 24 hours</CardDescription>
+                <CardTitle className="text-emerald-900 text-2xl">எங்களுக்கு செய்தி அனுப்புங்கள்</CardTitle>
+                <CardDescription className="text-emerald-700">நாங்கள் 24 மணி நேரத்திற்குள் பதிலளிப்போம்</CardDescription>
               </CardHeader>
               <CardContent>
                 <form className="space-y-5" action="https://formsubmit.co/iyarkaiarisi@gmail.com" method="POST">
                   <div>
-                    <label className="block text-sm font-semibold text-amber-900 mb-2">Full Name</label>
+                    <label className="block text-sm font-semibold text-emerald-900 mb-2">முழு பெயர்</label>
                     <input
                       type="text"
-                      className="w-full px-4 py-3 border border-amber-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-200 bg-amber-50/50"
-                      placeholder="Your full name"
+                      className="w-full px-4 py-3 border border-emerald-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all duration-200 bg-emerald-50/50"
+                      placeholder="உங்கள் முழு பெயர்"
                       name="name"
                       required
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-amber-900 mb-2">Email Address</label>
+                    <label className="block text-sm font-semibold text-emerald-900 mb-2">மின்னஞ்சல் முகவரி</label>
                     <input
                       type="email"
-                      className="w-full px-4 py-3 border border-amber-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-200 bg-amber-50/50"
-                      placeholder="your@email.com"
+                      className="w-full px-4 py-3 border border-emerald-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all duration-200 bg-emerald-50/50"
+                      placeholder="உங்கள்@மின்னஞ்சல்.com"
                       name="email"
                       required
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-semibold text-amber-900 mb-2">Message</label>
+                    <label className="block text-sm font-semibold text-emerald-900 mb-2">செய்தி</label>
                     <textarea
                       rows={4}
-                      className="w-full px-4 py-3 border border-amber-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all duration-200 bg-amber-50/50 resize-none"
-                      placeholder="Tell us about your needs..."
+                      className="w-full px-4 py-3 border border-emerald-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all duration-200 bg-emerald-50/50 resize-none"
+                      placeholder="உங்கள் தேவைகள் பற்றி எங்களுக்கு சொல்லுங்கள்..."
                       name="message"
                       required
                     ></textarea>
                   </div>
-                  <Button className="w-full bg-gradient-to-r from-amber-600 to-orange-500 hover:from-amber-700 hover:to-orange-600 text-white py-3 font-semibold shadow-lg hover:shadow-xl transition-all duration-200">
-                    Send Message
+                  <Button className="w-full bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white py-3 font-semibold shadow-lg hover:shadow-xl transition-all duration-200">
+                    செய்தி அனுப்புங்கள்
                   </Button>
                 </form>
               </CardContent>
@@ -261,33 +267,33 @@ export default function HomePage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-gradient-to-r from-amber-900 via-orange-800 to-amber-900 text-amber-50 py-12 px-4">
+      <footer className="bg-gradient-to-r from-emerald-900 via-teal-800 to-emerald-900 text-emerald-50 py-12 px-4">
         <div className="container mx-auto">
           <div className="grid md:grid-cols-3 gap-8 mb-8">
             <div className="flex items-center gap-4">
               <img src="newlogo.png" width="80" height="80" alt="Logo" className="rounded-lg shadow-lg" />
               <div>
                 <h3 className="text-xl font-bold">IYARKAI ARISI</h3>
-                <p className="text-amber-200 text-sm">Traditional Rice Manufacturing</p>
+                <p className="text-emerald-200 text-sm">பாரம்பரிய அரிசி உற்பத்தி</p>
               </div>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">Quick Links</h4>
-              <div className="space-y-2 text-amber-100">
-                <a href="#about" className="hover:text-white transition-colors">About</a><br/>
-                <a href="#products" className="hover:text-white transition-colors">Products</a><br/>
-                <a href="#contact" className="hover:text-white transition-colors">Contact</a>
+              <h4 className="font-semibold mb-4">விரைவு இணைப்புகள்</h4>
+              <div className="space-y-2 text-emerald-100">
+                <a href="#about" className="hover:text-white transition-colors">பற்றி</a><br/>
+                <a href="#products" className="hover:text-white transition-colors">பொருட்கள்</a><br/>
+                <a href="#contact" className="hover:text-white transition-colors">தொடர்பு</a>
               </div>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <p className="text-amber-100">+91 7598146980</p>
-              <p className="text-amber-100">iyarkaiarisi@gmail.com</p>
+              <h4 className="font-semibold mb-4">தொடர்பு</h4>
+              <p className="text-emerald-100">+91 7598146980</p>
+              <p className="text-emerald-100">iyarkaiarisi@gmail.com</p>
             </div>
           </div>
-          <div className="border-t border-amber-700 pt-8 text-center text-amber-200">
-            <p className="mb-2">Traditional Rice Manufacturing - Preserving Heritage, Delivering Quality</p>
-            <p className="text-sm">© 2025 Iyarkaiarisi. All rights reserved.</p>
+          <div className="border-t border-emerald-700 pt-8 text-center text-emerald-200">
+            <p className="mb-2">பாரம்பரிய அரிசி உற்பத்தி - மரபை பாதுகாக்கல், தர வழங்கல்</p>
+            <p className="text-sm">© 2025 Iyarkaiarisi. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளது.</p>
           </div>
         </div>
       </footer>
