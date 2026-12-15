@@ -1,30 +1,35 @@
-# New Project
+# Iyarkai Arisi
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+A responsive bilingual (English/Tamil) website built with React 18 and Vite.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/solomons-projects-40c856f6/v0-new-project-mxlcl3xsv3m)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/MXLcl3xSV3M)
+## Pages
+- `/` — Home
+- `/about` — About
+- `/products` — Product catalogue
+- `/products/:slug` — Product details
+- `/process` — Our process
+- `/contact` — Contact and enquiry
 
-## Overview
+## Local development
+```bash
+npm install
+npm run dev
+```
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-## Deployment
+## Vercel deployment
+This project is configured for Vercel static hosting. Use:
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
 
-Your project is live at:
+`vercel.json` rewrites client-side routes to `index.html`.
 
-**[https://vercel.com/solomons-projects-40c856f6/v0-new-project-mxlcl3xsv3m](https://vercel.com/solomons-projects-40c856f6/v0-new-project-mxlcl3xsv3m)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.dev/chat/projects/MXLcl3xSV3M](https://v0.dev/chat/projects/MXLcl3xSV3M)**
-
-## How It Works
-
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## Before launch
+Update `src/config/site.js` with the verified business WhatsApp number, phone, email, address and social links. Replace sample photography and verify product details, pack sizes and all business claims before publishing.
