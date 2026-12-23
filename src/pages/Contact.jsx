@@ -12,9 +12,18 @@ export default function Contact() {
   const update = (e) => setForm({ ...form, [e.target.name]: e.target.value });
   const send = (e) => {
     e.preventDefault();
-    if (!form.name.trim() || !form.message.trim()) { setError("Please enter your name and message."); return; }
-    const url = buildWhatsAppLink(\`Hello Iyarkai Arisi,\nName: \${form.name}\nPhone: \${form.phone}\nEnquiry: \${form.message}\`);
-    if (!url) { setError("Please configure the WhatsApp number in src/config/site.js before using the enquiry form."); return; }
+    if (!form.name.trim() || !form.message.trim()) {
+      setError("Please enter your name and message.");
+      return;
+    }
+    const url = buildWhatsAppLink(`Hello Iyarkai Arisi,
+Name: ${form.name}
+Phone: ${form.phone}
+Enquiry: ${form.message}`);
+    if (!url) {
+      setError("WhatsApp enquiry is not configured yet. Please contact us directly.");
+      return;
+    }
     setError("");
     window.open(url, "_blank", "noopener,noreferrer");
   };
@@ -24,8 +33,8 @@ export default function Contact() {
     <section className="contact-layout section-pad">
       <div className="contact-info"><span className="eyebrow eyebrow-dark">WE'RE HERE TO HELP</span><h2>Let's start a conversation.</h2><p>Tell us what you are looking for and we will get back to you.</p>
         {siteConfig.address && <div><MapPin/><span>{siteConfig.address}</span></div>}
-        {siteConfig.phone && <div><Phone/><a href={\`tel:\${siteConfig.phone}\`}>{siteConfig.phone}</a></div>}
-        {siteConfig.email && <div><Mail/><a href={\`mailto:\${siteConfig.email}\`}>{siteConfig.email}</a></div>}
+        {siteConfig.phone && <div><Phone/><a href={`tel:${siteConfig.phone}`}>{siteConfig.phone}</a></div>}
+        {siteConfig.email && <div><Mail/><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></div>}
         {direct && <a className="button button-green" href={direct} target="_blank" rel="noreferrer"><MessageCircle/> {t.contact.whatsapp} <ArrowUpRight/></a>}
       </div>
       <form className="contact-form" onSubmit={send}>
